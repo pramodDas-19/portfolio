@@ -116,6 +116,8 @@ npm start
 
 - **Agency Principals**: Pramod Das & Kalyani Patil
 - **Discipline**: Web Design and Development
-- **WhatsApp Lines**: `+91 8767049312` | `+91 8237858587`
+- **WhatsApp Lines**: `+91 7620925578` | `+91 8237858587`
+- **Email**: `dpwebstudioos@gmail.com`
+- **Instagram**: [`@dpwebstudio.official`](https://www.instagram.com/dpwebstudio.official/)
 - **Location**: Goa, India (Deploying worldwide)
 

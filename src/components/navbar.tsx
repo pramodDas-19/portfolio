@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useState } from "react";
 import { ThemeToggle } from "./theme-toggle";
 import { agencyInfo } from "@/data/projects";
-import { MessageSquare, Menu, X, ArrowUpRight } from "lucide-react";
+import { MessageSquare, Menu, X, ArrowUpRight, Instagram, Mail } from "lucide-react";
 
 export function Navbar() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -56,6 +56,16 @@ export function Navbar() {
         {/* Desktop Actions */}
         <div className="hidden md:flex items-center gap-3">
           <ThemeToggle />
+          <a
+            href={agencyInfo.instagram}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="p-2 rounded-full border border-sand-300 dark:border-coastal-800 bg-sand-100 dark:bg-coastal-900/80 text-coastal-800 dark:text-sand-200 hover:text-pink-600 dark:hover:text-pink-400 hover:bg-sand-200 dark:hover:bg-coastal-800 transition-colors focus-visible:ring-2 focus-visible:ring-coastal-500"
+            title="Follow us on Instagram"
+            aria-label="Instagram"
+          >
+            <Instagram className="w-4 h-4" />
+          </a>
           <a
             href={whatsappUrl}
             target="_blank"
@@ -125,6 +135,25 @@ export function Navbar() {
             >
               <MessageSquare className="w-4 h-4 text-emerald-400 dark:text-emerald-600" />
               <span>WhatsApp Us: +91 {agencyInfo.phones[0]}</span>
+            </a>
+          </div>
+          <div className="pt-2 flex items-center justify-between text-xs text-coastal-700 dark:text-sand-300 px-1">
+            <a
+              href={`mailto:${agencyInfo.emails[0]}`}
+              className="inline-flex items-center gap-1.5 hover:text-clay-600 dark:hover:text-clay-300"
+            >
+              <Mail className="w-3.5 h-3.5 text-clay-600 dark:text-clay-400" />
+              <span>{agencyInfo.emails[0]}</span>
+            </a>
+            <a
+              href={agencyInfo.instagram}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 hover:text-pink-600 dark:hover:text-pink-400"
+            >
+              <Instagram className="w-3.5 h-3.5 text-pink-600 dark:text-pink-400" />
+              <span>{agencyInfo.instagramHandle}</span>
+              <ArrowUpRight className="w-3 h-3 opacity-70" />
             </a>
           </div>
         </div>

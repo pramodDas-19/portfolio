@@ -1,7 +1,7 @@
 "use client";
 
 import { agencyInfo } from "@/data/projects";
-import { MessageSquare, Mail, Phone, Sparkles, ArrowUpRight } from "lucide-react";
+import { MessageSquare, Mail, Phone, Sparkles, ArrowUpRight, Instagram } from "lucide-react";
 
 export function ClosingCta() {
   const whatsapp1 = `https://wa.me/91${agencyInfo.phones[0]}?text=${encodeURIComponent(
@@ -22,8 +22,8 @@ export function ClosingCta() {
     <section id="contact" className="py-24 sm:py-32 bg-sand-100/60 dark:bg-coastal-950/70 border-t border-sand-200/80 dark:border-coastal-800/80 transition-colors">
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-10">
         <div className="space-y-4">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-clay-500/30 bg-clay-50/80 dark:bg-clay-950/40 text-clay-700 dark:text-clay-300 text-xs font-semibold">
-            <Sparkles className="w-3.5 h-3.5" />
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-clay-300/80 dark:border-clay-700/60 bg-clay-100 text-clay-900 dark:bg-clay-950/90 dark:text-clay-200 text-xs font-semibold shadow-xs">
+            <Sparkles className="w-3.5 h-3.5 text-clay-600 dark:text-clay-400" />
             <span>Direct Founder Consultation • Fast Turnarounds</span>
           </div>
 
@@ -68,7 +68,19 @@ export function ClosingCta() {
             className="inline-flex items-center gap-2.5 px-7 py-4 rounded-full border border-sand-300 dark:border-coastal-700 bg-sand-50 dark:bg-coastal-900 text-coastal-900 dark:text-sand-100 font-semibold text-base hover:bg-sand-200 dark:hover:bg-coastal-800 transition-all hover:translate-y-[-1px] focus-visible:ring-2 focus-visible:ring-coastal-500"
           >
             <Mail className="w-5 h-5 text-clay-600 dark:text-clay-400" />
-            <span>Send Email Brief</span>
+            <span>Email Brief: {agencyInfo.emails[0]}</span>
+          </a>
+
+          {/* Instagram Button */}
+          <a
+            href={agencyInfo.instagram}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2.5 px-7 py-4 rounded-full border border-sand-300 dark:border-coastal-700 bg-sand-50 dark:bg-coastal-900 text-coastal-900 dark:text-sand-100 font-semibold text-base hover:bg-sand-200 dark:hover:bg-coastal-800 transition-all hover:translate-y-[-1px] focus-visible:ring-2 focus-visible:ring-coastal-500"
+          >
+            <Instagram className="w-5 h-5 text-pink-600 dark:text-pink-400" />
+            <span>Instagram {agencyInfo.instagramHandle}</span>
+            <ArrowUpRight className="w-4 h-4 opacity-70" />
           </a>
         </div>
 

@@ -7,8 +7,10 @@ export const agencyInfo: AgencyInfo = {
   promise:
     "We design and build bespoke, high-converting digital flagships and modern web applications for luxury hospitality, real estate, and ambitious ventures.",
   location: "Goa, India",
-  phones: ["8767049312", "8237858587"],
-  emails: ["contact@dpwebstudio.com"],
+  phones: ["7620925578", "8237858587"],
+  emails: ["dpwebstudioos@gmail.com"],
+  instagram: "https://www.instagram.com/dpwebstudio.official/",
+  instagramHandle: "@dpwebstudio.official",
   founders: [
     { name: "Pramod Das", role: "Co-Founder & Lead Engineer" },
     { name: "Kalyani Patil", role: "Co-Founder & Design Director" },

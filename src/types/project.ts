@@ -27,6 +27,8 @@ export type AgencyInfo = {
   location: string;
   phones: string[];
   emails: string[];
+  instagram: string;
+  instagramHandle: string;
   founders: { name: string; role: string }[];
   specialty: string;
 };

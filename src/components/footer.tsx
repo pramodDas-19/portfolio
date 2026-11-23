@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { agencyInfo } from "@/data/projects";
-import { MessageSquare, Phone, ArrowUpRight, Compass, Code2 } from "lucide-react";
+import { MessageSquare, Phone, ArrowUpRight, Compass, Code2, Mail, Instagram } from "lucide-react";
 
 export function Footer() {
   const whatsappPrimary = `https://wa.me/91${agencyInfo.phones[0]}?text=${encodeURIComponent(
@@ -28,6 +28,28 @@ export function Footer() {
             <div className="flex items-center gap-2 text-xs font-medium text-coastal-700 dark:text-sand-400">
               <Compass className="w-4 h-4 text-clay-500" />
               <span>Engineered from {agencyInfo.location} • Deploying worldwide</span>
+            </div>
+
+            {/* Email & Instagram Links */}
+            <div className="pt-2 flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-4 text-xs">
+              <a
+                href={`mailto:${agencyInfo.emails[0]}`}
+                className="inline-flex items-center gap-2 font-medium text-coastal-800 dark:text-sand-300 hover:text-clay-600 dark:hover:text-clay-400 transition-colors"
+              >
+                <Mail className="w-4 h-4 text-clay-600 dark:text-clay-400" />
+                <span>{agencyInfo.emails[0]}</span>
+              </a>
+              <span className="hidden sm:inline text-sand-400 dark:text-coastal-700">•</span>
+              <a
+                href={agencyInfo.instagram}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 font-medium text-coastal-800 dark:text-sand-300 hover:text-clay-600 dark:hover:text-clay-400 transition-colors"
+              >
+                <Instagram className="w-4 h-4 text-pink-600 dark:text-pink-400" />
+                <span>{agencyInfo.instagramHandle}</span>
+                <ArrowUpRight className="w-3 h-3 opacity-70" />
+              </a>
             </div>
           </div>
 
@@ -85,6 +107,30 @@ export function Footer() {
                 <div className="mt-1.5 text-xs text-coastal-700/80 dark:text-sand-400 font-mono">
                   +91 {agencyInfo.phones[1]}
                 </div>
+              </div>
+
+              {/* Instagram Card */}
+              <div className="p-3 rounded-xl border border-sand-200 dark:border-coastal-800 bg-sand-50/60 dark:bg-coastal-900/60 flex items-center justify-between">
+                <div className="flex items-center gap-2.5">
+                  <Instagram className="w-4 h-4 text-pink-600 dark:text-pink-400" />
+                  <div>
+                    <div className="text-xs font-semibold text-coastal-900 dark:text-sand-100">
+                      Instagram Studio
+                    </div>
+                    <div className="text-[11px] text-coastal-700/80 dark:text-sand-400 font-mono">
+                      {agencyInfo.instagramHandle}
+                    </div>
+                  </div>
+                </div>
+                <a
+                  href={agencyInfo.instagram}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1 text-xs font-semibold px-2.5 py-1 rounded-md bg-sand-200 dark:bg-coastal-800 text-coastal-900 dark:text-sand-200 hover:bg-sand-300 dark:hover:bg-coastal-700 transition-colors"
+                >
+                  <span>Follow</span>
+                  <ArrowUpRight className="w-3 h-3" />
+                </a>
               </div>
             </div>
           </div>

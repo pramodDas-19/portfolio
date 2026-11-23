@@ -23,6 +23,8 @@ export default function HomePage() {
       jobTitle: f.role,
     })),
     telephone: `+91${agencyInfo.phones[0]}`,
+    email: agencyInfo.emails[0],
+    sameAs: [agencyInfo.instagram],
     knowsAbout: [
       "Web Design",
       "Next.js Development",

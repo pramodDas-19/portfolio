@@ -142,7 +142,7 @@ export default async function CaseStudyPage({ params }: CaseStudyProps) {
         {/* 1. HEADER SECTION */}
         <header className="space-y-8 pb-12 border-b border-sand-200/80 dark:border-coastal-800/80">
           <div className="flex flex-wrap items-center gap-3">
-            <span className="px-3 py-1 rounded-full text-xs font-semibold bg-clay-100 dark:bg-clay-950/60 text-clay-700 dark:text-clay-300 border border-clay-500/20">
+            <span className="px-3 py-1 rounded-full text-xs font-semibold bg-clay-100 dark:bg-clay-950/90 text-clay-900 dark:text-clay-200 border border-clay-300/80 dark:border-clay-700/60 shadow-xs">
               {project.clientType}
             </span>
             <span className="inline-flex items-center gap-1.5 text-xs text-coastal-600 dark:text-sand-400">
