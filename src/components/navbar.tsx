@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { useState } from "react";
 import { ThemeToggle } from "./theme-toggle";
 import { agencyInfo } from "@/data/projects";
@@ -18,8 +19,17 @@ export function Navbar() {
         {/* Brand */}
         <Link
           href="/"
-          className="group flex items-center focus-visible:ring-2 focus-visible:ring-coastal-500 rounded-sm"
+          className="group flex items-center gap-2.5 sm:gap-3 focus-visible:ring-2 focus-visible:ring-coastal-500 rounded-sm"
         >
+          <div className="relative w-7 h-7 sm:w-8 sm:h-8 rounded-full overflow-hidden shrink-0 border border-sand-300/80 dark:border-coastal-700 bg-sand-200/60 dark:bg-coastal-900 shadow-xs">
+            <Image
+              src="/logo.png"
+              alt="D & P Web Studio emblem"
+              fill
+              className="object-cover"
+              priority
+            />
+          </div>
           <span className="font-display text-lg sm:text-2xl md:text-3xl font-extrabold tracking-tight whitespace-nowrap text-coastal-900 dark:text-sand-50 group-hover:text-coastal-600 dark:group-hover:text-coastal-300 transition-colors">
             D &amp; P <span className="font-medium text-coastal-700 dark:text-sand-300">Web Studio</span>
           </span>

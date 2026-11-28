@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { agencyInfo } from "@/data/projects";
 import { MessageSquare, Phone, ArrowUpRight, Compass, Code2, Mail, Instagram } from "lucide-react";
 
@@ -17,7 +18,15 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-12 gap-12 lg:gap-16">
           {/* Brand Col */}
           <div className="md:col-span-5 space-y-5">
-            <div className="flex items-center gap-2.5">
+            <div className="flex items-center gap-3">
+              <div className="relative w-8 h-8 sm:w-9 sm:h-9 rounded-full overflow-hidden shrink-0 border border-sand-300/80 dark:border-coastal-700 bg-sand-200/60 dark:bg-coastal-900 shadow-xs">
+                <Image
+                  src="/logo.png"
+                  alt="D & P Web Studio emblem"
+                  fill
+                  className="object-cover"
+                />
+              </div>
               <span className="font-display text-2xl sm:text-3xl font-extrabold tracking-tight text-coastal-900 dark:text-sand-50">
                 {agencyInfo.name}
               </span>

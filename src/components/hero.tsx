@@ -52,7 +52,9 @@ export function Hero() {
               transition={{ duration: 0.4 }}
               className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full border border-coastal-700/20 dark:border-coastal-600/30 bg-sand-100/90 dark:bg-coastal-900/80 text-coastal-900 dark:text-sand-100 text-xs sm:text-sm font-medium backdrop-blur-sm shadow-xs"
             >
-              <span className="flex h-2 w-2 rounded-full bg-emerald-500 animate-pulse" />
+              <div className="relative w-4 h-4 rounded-full overflow-hidden shrink-0 border border-sand-300 dark:border-coastal-700">
+                <Image src="/logo.png" alt="D & P emblem" fill className="object-cover" />
+              </div>
               <span className="font-semibold">{agencyInfo.name}</span>
               <span className="text-coastal-400 dark:text-coastal-600">•</span>
               <span className="text-clay-600 dark:text-clay-400 font-medium">
