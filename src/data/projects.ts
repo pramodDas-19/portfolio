@@ -658,6 +658,238 @@ export const projects: Project[] = [
     ],
     featured: true,
   },
+  {
+    slug: "decornest",
+    name: "DecorNest",
+    client: "DecorNest Living",
+    clientType: "Home Décor & Living",
+    year: 2026,
+    liveUrl: "https://home-decor-khaki-six.vercel.app/",
+    summary:
+      "Modern luxury home décor and lifestyle flagship offering curated handcrafted furniture, artisanal lighting, and minimalist interior accents.",
+    role: [
+      "Brand Strategy",
+      "UI/UX Design",
+      "Full Stack Development",
+      "E-Commerce Architecture",
+    ],
+    stack: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion"],
+    overview:
+      "DecorNest is an artisanal home décor and lifestyle brand offering curated collections of modern Scandinavian-tropical furniture, sculptural lighting, hand-thrown ceramics, and bespoke wall accents for discerning homeowners and interior architects.",
+    problem:
+      "The brand needed an editorial, tactile online shopping experience that felt like flipping through an architectural lookbook, breaking free from cluttered, generic e-commerce templates while providing fast product discovery and virtual styling consultations.",
+    solution:
+      "Engineered a high-aesthetic digital storefront featuring interactive lookbook galleries with shopping hotspots, dynamic category filtering, a personalized interior style quiz, and frictionless WhatsApp and consultation booking triggers.",
+    features: [
+      {
+        title: "Interactive Lookbook with Hotspots",
+        text: "Shoppers explore curated room scenes with tactile tap-to-inspect hotspots revealing materials, pricing, and 1-click styling inquiries.",
+      },
+      {
+        title: "Personalized Style Quiz Engine",
+        text: "An interactive interior design diagnostic matching visitors to their ideal home aesthetic: Minimalist Japandi, Warm Organic, or Coastal Modern.",
+      },
+      {
+        title: "Direct WhatsApp & Consultation Concierge",
+        text: "Enables clients to request bespoke fabric swatches and book 1-on-1 virtual consultations with interior architects.",
+      },
+      {
+        title: "Sub-Second Category Discovery",
+        text: "Fluid micro-animations and instantaneous client-side filtering across Furniture, Lighting, Décor Accents, and Textured Wall Art.",
+      },
+    ],
+    design: {
+      colors: ["#F7F2E8", "#B96F4A", "#352F29", "#8C907E"],
+      fonts: ["Cinzel", "Plus Jakarta Sans"],
+    },
+    images: [
+      {
+        src: "/work/decornest/desktop.png",
+        alt: "DecorNest luxury home decor desktop flagship preview",
+        kind: "desktop",
+      },
+      {
+        src: "/work/decornest/mobile.png",
+        alt: "DecorNest mobile responsive shopping experience",
+        kind: "mobile",
+      },
+    ],
+    featured: true,
+  },
+  {
+    slug: "aangan-and-aura",
+    name: "Aangan & Aura",
+    client: "Aangan & Aura Celebrations",
+    clientType: "Weddings & Bespoke Events",
+    year: 2026,
+    liveUrl: "https://event-management-wedding.vercel.app/",
+    summary:
+      "Thoughtfully curated luxury destination weddings and heritage celebrations across Goa, Rajasthan, and nationwide.",
+    role: [
+      "Brand Narrative",
+      "UI/UX Art Direction",
+      "Next.js Engineering",
+      "Inquiry Optimization",
+    ],
+    stack: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion"],
+    overview:
+      "Aangan & Aura is an artisanal wedding planning and experiential design studio crafting deeply personal, heritage-inspired destination weddings that balance timeless Indian warmth with modern refinement.",
+    problem:
+      "Couples planning destination weddings from across India and abroad were overwhelmed by cookie-cutter event agencies and sought a transparent, reassuring planning team with impeccable aesthetic taste and calm execution.",
+    solution:
+      "Designed an intimate, emotionally resonant digital showcase highlighting real celebrations, curated tier packages (Silver, Gold, Royal), and an intuitive inquiry flow connecting couples directly with wedding directors.",
+    features: [
+      {
+        title: "Real Celebrations Gallery",
+        text: "High-resolution visual retrospective with immersive full-screen lightbox previews of intimate sangeets, royal mandaps, and coastal receptions.",
+      },
+      {
+        title: "Curated Planning Tiers",
+        text: "Transparent overview of comprehensive services ranging from partial month-of styling to full end-to-end royal wedding production.",
+      },
+      {
+        title: "Thoughtful Storytelling Approach",
+        text: "Editorial narrative detailing the studio's listening-first methodology, calming coordination, and heritage floral aesthetics.",
+      },
+      {
+        title: "Instant Wedding Consultation Trigger",
+        text: "Pre-filled inquiry form and WhatsApp integration routing wedding dates, guest counts, and venue preferences to senior planners.",
+      },
+    ],
+    design: {
+      colors: ["#FAF7F2", "#C27A58", "#332A26", "#D4A373"],
+      fonts: ["Syne", "Plus Jakarta Sans"],
+    },
+    images: [
+      {
+        src: "/work/aangan-and-aura/desktop.png",
+        alt: "Aangan & Aura bespoke weddings desktop flagship preview",
+        kind: "desktop",
+      },
+      {
+        src: "/work/aangan-and-aura/mobile.png",
+        alt: "Aangan & Aura mobile responsive wedding experience",
+        kind: "mobile",
+      },
+    ],
+    featured: true,
+  },
+  {
+    slug: "rangoli-routes",
+    name: "Rangoli Routes",
+    client: "Rangoli Routes Travel Studio",
+    clientType: "Experiential Travel & Tours",
+    year: 2026,
+    liveUrl: "https://rangoli-routes--india-journeys-plan.vercel.app/",
+    summary:
+      "Curated, privately guided India journeys planned by local experts — from royal Rajasthan palaces to tranquil Kerala backwaters.",
+    role: [
+      "Experience Design",
+      "Editorial Web Development",
+      "Itinerary Funnel Engineering",
+      "Mobile Optimization",
+    ],
+    stack: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion"],
+    overview:
+      "Rangoli Routes is an independent experiential travel collective designing custom private journeys across India, pairing travelers with vetted local hosts, heritage boutique properties, and authentic regional culture.",
+    problem:
+      "Discerning international and domestic travelers wanted bespoke, flexible itineraries instead of rigid group bus tours, but needed transparent pricing, verified logistics, and 24/7 on-ground assistance.",
+    solution:
+      "Architected an editorial travel discovery portal showcasing signature itineraries, customizable day-by-day routes, transparent inclusions, and a multi-step custom trip planner.",
+    features: [
+      {
+        title: "Signature Route Itineraries",
+        text: "Deep-dive previews for Golden Triangle, Royal Rajasthan, Kerala Backwaters, and high-altitude Ladakh circuits with interactive breakdowns.",
+      },
+      {
+        title: "Custom Journey Request Engine",
+        text: "Frictionless travel planner capturing dates, pacing, travel style, and regional preferences for tailor-made proposals.",
+      },
+      {
+        title: "Transparent Inclusions Breakdown",
+        text: "Clear transparency on private transfers, luxury boutique stays, licensed neighbourhood guides, and breakfast inclusions.",
+      },
+      {
+        title: "Local Concierge WhatsApp Support",
+        text: "Instant direct line to on-ground journey coordinators for custom route adjustments and live traveler support.",
+      },
+    ],
+    design: {
+      colors: ["#FDFBF7", "#2C4035", "#D97736", "#E8DFD1"],
+      fonts: ["Syne", "Plus Jakarta Sans"],
+    },
+    images: [
+      {
+        src: "/work/rangoli-routes/desktop.png",
+        alt: "Rangoli Routes India travel portal desktop preview",
+        kind: "desktop",
+      },
+      {
+        src: "/work/rangoli-routes/mobile.png",
+        alt: "Rangoli Routes mobile responsive itinerary experience",
+        kind: "mobile",
+      },
+    ],
+    featured: true,
+  },
+  {
+    slug: "anvaya-studio",
+    name: "Anvaya Studio",
+    client: "Anvaya Studio Architecture",
+    clientType: "Architecture & Interior Design",
+    year: 2026,
+    liveUrl: "https://anvaya-studio--architecture-and-int.vercel.app/",
+    summary:
+      "Contemporary tropical architectural practice and bespoke interior design studio crafting timeless private residences and living sanctuaries.",
+    role: [
+      "Brand Identity",
+      "Editorial Web Design",
+      "Next.js Engineering",
+      "Portfolio Curation",
+    ],
+    stack: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion"],
+    overview:
+      "Anvaya Studio is an architectural and interior design firm specializing in climate-responsive private villas, coastal estates, and restorative interior sanctuaries that celebrate natural laterite stone, raw concrete, and warm timber craftsmanship.",
+    problem:
+      "The practice required an understated, brutalist-luxury digital monograph to present their spatial works to high-net-worth estate buyers, hotel owners, and design publications.",
+    solution:
+      "Crafted a museum-grade digital monograph featuring expansive full-width spatial imagery, project architectural specs, material palettes, and direct studio consultation lines.",
+    features: [
+      {
+        title: "Curated Spatial Monographs",
+        text: "Architectural project deep-dives detailing site topography, climate design, floor plan layouts, and material palettes.",
+      },
+      {
+        title: "Tactile Material & Light Studies",
+        text: "Interactive design showcases spotlighting laterite stone, rammed earth, board-formed concrete, and hand-finished brass.",
+      },
+      {
+        title: "High-Net-Worth Private Inquiry",
+        text: "Discreet consultation concierge routing private residential briefs directly to the principal architects.",
+      },
+      {
+        title: "Publication & Press Kit",
+        text: "Instant access to high-res architectural monographs and project credentials for architectural digests and editorial features.",
+      },
+    ],
+    design: {
+      colors: ["#0E0F0E", "#C8AD81", "#F5F1E8", "#1E201E"],
+      fonts: ["Cinzel", "Plus Jakarta Sans"],
+    },
+    images: [
+      {
+        src: "/work/anvaya-studio/desktop.png",
+        alt: "Anvaya Studio architectural portfolio desktop preview",
+        kind: "desktop",
+      },
+      {
+        src: "/work/anvaya-studio/mobile.png",
+        alt: "Anvaya Studio mobile responsive portfolio preview",
+        kind: "mobile",
+      },
+    ],
+    featured: true,
+  },
 ];
 
 export function getAllProjects(): Project[] {

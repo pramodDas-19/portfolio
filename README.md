@@ -29,6 +29,10 @@ Built with **Next.js 15 (App Router)**, **TypeScript**, **Tailwind CSS**, and **
 9. **Global Estate Consultancy** (`/work/global-estate-consultancy`) — Luxury villas and verified real estate in Goa. [Live site](https://globalestateconsultancy.com/)
 10. **Velasca Vintage & Luxury Rentals** (`/work/velasca-goa`) — Vintage car rentals for weddings and editorial shoots in Goa. [Live site](https://www.velascagoa.com/)
 11. **BillEase** (`/work/billease`) — Multi-tenant billing, quotation, invoice, and payment ledger SaaS. [Live site](https://billease-v1.vercel.app/)
+12. **DecorNest** (`/work/decornest`) — Modern luxury home décor & lifestyle storefront. [Live site](https://home-decor-khaki-six.vercel.app/)
+13. **Aangan & Aura** (`/work/aangan-and-aura`) — Curated luxury destination weddings and heritage celebrations. [Live site](https://event-management-wedding.vercel.app/)
+14. **Rangoli Routes** (`/work/rangoli-routes`) — Curated India journeys and private expeditions planned by locals. [Live site](https://rangoli-routes--india-journeys-plan.vercel.app/)
+15. **Anvaya Studio** (`/work/anvaya-studio`) — Contemporary tropical architectural practice and bespoke interior monographs. [Live site](https://anvaya-studio--architecture-and-int.vercel.app/)
 
 ---
 
