@@ -131,59 +131,6 @@ export const projects: Project[] = [
     featured: true,
   },
   {
-    slug: "elan-events",
-    name: "Élan Events",
-    client: "Élan Events Goa",
-    clientType: "Events & Celebrations",
-    year: 2025,
-    liveUrl: "https://elan-events-gamma.vercel.app/",
-    summary:
-      "Beautifully planned, effortlessly remembered destination weddings and bespoke celebrations.",
-    role: ["Brand Design", "Frontend Development", "Visual Storytelling"],
-    stack: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion"],
-    overview:
-      "Élan Events is an event production and destination wedding planning agency in Goa, specializing in high-concept weddings, private celebrations, and corporate galas.",
-    problem:
-      "High-net-worth couples and international event planners needed an editorial portfolio that conveyed production caliber, previous grand setups, and clear inquiry workflows.",
-    solution:
-      "Built an editorial, high-contrast visual portfolio featuring curated event narratives, category filtering, vendor capabilities, and an inquiry system.",
-    features: [
-      {
-        title: "Curated Event Portfolios",
-        text: "Visual narrative albums for grand destination weddings, coastal ceremonies, and corporate galas.",
-      },
-      {
-        title: "Multi-Parameter Inquiry Flow",
-        text: "Structured consultation form capturing dates, guest counts, venue preferences, and aesthetic vision.",
-      },
-      {
-        title: "Full-Scale Production Overview",
-        text: "Detailed breakdowns of decor styling, artist curation, logistics, and on-day execution.",
-      },
-      {
-        title: "Smooth Image Optimization",
-        text: "Staggered transitions and responsive media delivery built for photo-heavy event galleries.",
-      },
-    ],
-    design: {
-      colors: ["#141414", "#F4F1EA", "#D4AF37", "#2A2A2A"],
-      fonts: ["Playfair Display", "Plus Jakarta Sans"],
-    },
-    images: [
-      {
-        src: "/work/elan-events/desktop.png",
-        alt: "Élan Events desktop preview",
-        kind: "desktop",
-      },
-      {
-        src: "/work/elan-events/mobile.png",
-        alt: "Élan Events mobile view",
-        kind: "mobile",
-      },
-    ],
-    featured: true,
-  },
-  {
     slug: "the-ivory-hall",
     name: "The Ivory Hall",
     client: "The Ivory Hall",
@@ -885,6 +832,59 @@ export const projects: Project[] = [
       {
         src: "/work/anvaya-studio/mobile.png",
         alt: "Anvaya Studio mobile responsive portfolio preview",
+        kind: "mobile",
+      },
+    ],
+    featured: true,
+  },
+  {
+    slug: "elan-events",
+    name: "Élan Events",
+    client: "Élan Events Goa",
+    clientType: "Events & Celebrations",
+    year: 2025,
+    liveUrl: "https://elan-events-gamma.vercel.app/",
+    summary:
+      "Beautifully planned, effortlessly remembered destination weddings and bespoke celebrations.",
+    role: ["Brand Design", "Frontend Development", "Visual Storytelling"],
+    stack: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion"],
+    overview:
+      "Élan Events is an event production and destination wedding planning agency in Goa, specializing in high-concept weddings, private celebrations, and corporate galas.",
+    problem:
+      "High-net-worth couples and international event planners needed an editorial portfolio that conveyed production caliber, previous grand setups, and clear inquiry workflows.",
+    solution:
+      "Built an editorial, high-contrast visual portfolio featuring curated event narratives, category filtering, vendor capabilities, and an inquiry system.",
+    features: [
+      {
+        title: "Curated Event Portfolios",
+        text: "Visual narrative albums for grand destination weddings, coastal ceremonies, and corporate galas.",
+      },
+      {
+        title: "Multi-Parameter Inquiry Flow",
+        text: "Structured consultation form capturing dates, guest counts, venue preferences, and aesthetic vision.",
+      },
+      {
+        title: "Full-Scale Production Overview",
+        text: "Detailed breakdowns of decor styling, artist curation, logistics, and on-day execution.",
+      },
+      {
+        title: "Smooth Image Optimization",
+        text: "Staggered transitions and responsive media delivery built for photo-heavy event galleries.",
+      },
+    ],
+    design: {
+      colors: ["#141414", "#F4F1EA", "#D4AF37", "#2A2A2A"],
+      fonts: ["Playfair Display", "Plus Jakarta Sans"],
+    },
+    images: [
+      {
+        src: "/work/elan-events/desktop.png",
+        alt: "Élan Events desktop preview",
+        kind: "desktop",
+      },
+      {
+        src: "/work/elan-events/mobile.png",
+        alt: "Élan Events mobile view",
         kind: "mobile",
       },
     ],
