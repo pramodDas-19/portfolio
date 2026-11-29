@@ -131,109 +131,114 @@ export const projects: Project[] = [
     featured: true,
   },
   {
-    slug: "the-ivory-hall",
-    name: "The Ivory Hall",
-    client: "The Ivory Hall",
-    clientType: "Hospitality & Venues",
+    slug: "shalom-paradise",
+    name: "SHALOM Paradise",
+    client: "SHALOM Vacation Stay",
+    clientType: "Hospitality & Vacation Stay",
     year: 2025,
-    liveUrl: "https://the-ivory-hall.vercel.app/",
+    liveUrl: "https://shalomparadise.com/",
     summary:
-      "A refined event venue designed for weddings, banquets, and unforgettable celebrations.",
-    role: ["Web Architecture", "UI Design", "Local SEO"],
-    stack: ["Next.js", "TypeScript", "Tailwind CSS", "Lucide React"],
-    overview:
-      "The Ivory Hall is an architectural banquet and convention venue offering air-conditioned grand halls, open-air lawns, and full banquet support.",
-    problem:
-      "Event hosts needed clear spatial metrics, hall capacity figures, stage configurations, and quick access to inspect date availability without endless phone tags.",
-    solution:
-      "Crafted an architectural digital presence detailing hall dimensions, banquet services, visual tour galleries, and direct venue visit bookings.",
-    features: [
-      {
-        title: "Hall & Lawn Capacity Visualizer",
-        text: "Clear breakdowns of banquet, theater, and floating capacities across individual indoor and outdoor spaces.",
-      },
-      {
-        title: "Venue Walkthrough Gallery",
-        text: "High-resolution photo tours of dining areas, stage setups, green rooms, and architectural details.",
-      },
-      {
-        title: "Inspection & Availability Scheduling",
-        text: "Direct calendar inquiry allowing prospective clients to book in-person site walk-throughs.",
-      },
-      {
-        title: "In-House Vendor Directory",
-        text: "Highlights catering facilities, valet parking, sound integration, and bridal preparation suites.",
-      },
-    ],
-    design: {
-      colors: ["#1A1A1A", "#F9F8F5", "#C5A880", "#EAE6DE"],
-      fonts: ["Cinzel", "Plus Jakarta Sans"],
-    },
-    images: [
-      {
-        src: "/work/the-ivory-hall/desktop.png",
-        alt: "The Ivory Hall desktop preview",
-        kind: "desktop",
-      },
-      {
-        src: "/work/the-ivory-hall/mobile.png",
-        alt: "The Ivory Hall mobile view",
-        kind: "mobile",
-      },
-    ],
-    featured: true,
-  },
-  {
-    slug: "noir-beat",
-    name: "NOIR BEAT",
-    client: "NOIR BEAT Entertainment",
-    clientType: "Entertainment & Creative",
-    year: 2025,
-    liveUrl: "https://nor-bit.vercel.app/",
-    summary:
-      "Premier DJ performances, club residencies, sound, lighting, and nightlife production.",
-    role: ["Creative Direction", "Web Development", "Audio-Visual Styling"],
+      "Cozy 1BHK apartment stay with private pool in Seraulim, Goa — 2.5 km from Colva Beach.",
+    role: ["Full Stack Development", "Direct Booking Flow", "Local SEO"],
     stack: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion"],
     overview:
-      "NOIR BEAT is an audio-visual entertainment collective delivering high-energy DJ performances, state-of-the-art concert sound systems, and lighting for festivals and clubs.",
+      "SHALOM is a boutique 1BHK holiday apartment located in Seraulim, South Goa, featuring a private swimming pool, garden-view balcony, kitchenette, and high-speed Wi-Fi.",
     problem:
-      "The brand required a high-energy, dark-aesthetic digital presence to showcase live sets, technical stage riders, sound equipment, and quick booking access for promoters.",
+      "Relying solely on OTA platforms resulted in heavy platform commissions and limited personal communication with recurring guests.",
     solution:
-      "Engineered an electric dark-mode aesthetic with neon accents, dynamic mix previews, gear inventory specifications, and promoter booking forms.",
+      "Engineered an inviting direct-booking landing page highlighting verified amenities, beach proximity, house guidelines, and direct WhatsApp reservation.",
     features: [
       {
-        title: "High-Energy Dark Aesthetics",
-        text: "Deep black background paired with pulse accents mirroring stage lighting and nightlife vibes.",
+        title: "Apartment & Balcony Virtual Tour",
+        text: "Crisp photography showing the air-conditioned bedroom, pool-facing balcony, and equipped kitchen.",
       },
       {
-        title: "Live Sets & Musical Genres",
-        text: "Showcases previous festival performances, curated mixes, and sound styles.",
+        title: "South Goa Neighborhood Guide",
+        text: "Curated distances and drive times to Colva Beach, Benaulim, local bakeries, and cafes.",
       },
       {
-        title: "Technical Equipment & Rider Specs",
-        text: "Detailed inventory of professional acoustics, line arrays, lighting rigs, and DJ consoles.",
+        title: "Zero-Commission Direct Booking",
+        text: "Frictionless direct WhatsApp reservation saving guest fees and giving hosts full control.",
       },
       {
-        title: "Express Promoter Booking",
-        text: "Direct booking channel for event organizers, clubs, and wedding planners.",
+        title: "Host Transparency & Amenities",
+        text: "Transparent checklist detailing high-speed Wi-Fi, pool access hours, power backup, and parking.",
       },
     ],
     design: {
-      colors: ["#0A0A0A", "#FF2A5F", "#00F0FF", "#1F1F1F"],
+      colors: ["#10354A", "#F8FBFD", "#2A9D8F", "#1D5470"],
       fonts: ["Syne", "Plus Jakarta Sans"],
     },
     images: [
       {
-        src: "/work/noir-beat/desktop.png",
-        alt: "NOIR BEAT desktop showcase",
+        src: "/work/shalom-paradise/desktop.png",
+        alt: "SHALOM Paradise desktop showcase",
         kind: "desktop",
       },
       {
-        src: "/work/noir-beat/mobile.png",
-        alt: "NOIR BEAT mobile view",
+        src: "/work/shalom-paradise/mobile.png",
+        alt: "SHALOM Paradise mobile view",
         kind: "mobile",
       },
     ],
+  },
+  {
+    slug: "aangan-and-aura",
+    name: "Aangan & Aura",
+    client: "Aangan & Aura Celebrations",
+    clientType: "Weddings & Bespoke Events",
+    year: 2026,
+    liveUrl: "https://event-management-wedding.vercel.app/",
+    summary:
+      "Thoughtfully curated luxury destination weddings and heritage celebrations across Goa, Rajasthan, and nationwide.",
+    role: [
+      "Brand Narrative",
+      "UI/UX Art Direction",
+      "Next.js Engineering",
+      "Inquiry Optimization",
+    ],
+    stack: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion"],
+    overview:
+      "Aangan & Aura is an artisanal wedding planning and experiential design studio crafting deeply personal, heritage-inspired destination weddings that balance timeless Indian warmth with modern refinement.",
+    problem:
+      "Couples planning destination weddings from across India and abroad were overwhelmed by cookie-cutter event agencies and sought a transparent, reassuring planning team with impeccable aesthetic taste and calm execution.",
+    solution:
+      "Designed an intimate, emotionally resonant digital showcase highlighting real celebrations, curated tier packages (Silver, Gold, Royal), and an intuitive inquiry flow connecting couples directly with wedding directors.",
+    features: [
+      {
+        title: "Real Celebrations Gallery",
+        text: "High-resolution visual retrospective with immersive full-screen lightbox previews of intimate sangeets, royal mandaps, and coastal receptions.",
+      },
+      {
+        title: "Curated Planning Tiers",
+        text: "Transparent overview of comprehensive services ranging from partial month-of styling to full end-to-end royal wedding production.",
+      },
+      {
+        title: "Thoughtful Storytelling Approach",
+        text: "Editorial narrative detailing the studio's listening-first methodology, calming coordination, and heritage floral aesthetics.",
+      },
+      {
+        title: "Instant Wedding Consultation Trigger",
+        text: "Pre-filled inquiry form and WhatsApp integration routing wedding dates, guest counts, and venue preferences to senior planners.",
+      },
+    ],
+    design: {
+      colors: ["#FAF7F2", "#C27A58", "#332A26", "#D4A373"],
+      fonts: ["Syne", "Plus Jakarta Sans"],
+    },
+    images: [
+      {
+        src: "/work/aangan-and-aura/desktop.png",
+        alt: "Aangan & Aura bespoke weddings desktop flagship preview",
+        kind: "desktop",
+      },
+      {
+        src: "/work/aangan-and-aura/mobile.png",
+        alt: "Aangan & Aura mobile responsive wedding experience",
+        kind: "mobile",
+      },
+    ],
+    featured: true,
   },
   {
     slug: "savour-catering",
@@ -288,209 +293,53 @@ export const projects: Project[] = [
     ],
   },
   {
-    slug: "spice-farm",
-    name: "Royal Orchard & Spice Farm",
-    client: "Royal Orchard & Spice Farm",
-    clientType: "Agro-tourism & Experiences",
+    slug: "the-ivory-hall",
+    name: "The Ivory Hall",
+    client: "The Ivory Hall",
+    clientType: "Hospitality & Venues",
     year: 2025,
-    liveUrl: "https://spice-farm.vercel.app/",
+    liveUrl: "https://the-ivory-hall.vercel.app/",
     summary:
-      "Discover the flavours of Goa naturally — an authentic agro-tourism experience in Sattari, Goa.",
-    role: ["Brand Strategy", "Website Development", "Local SEO"],
+      "A refined event venue designed for weddings, banquets, and unforgettable celebrations.",
+    role: ["Web Architecture", "UI Design", "Local SEO"],
     stack: ["Next.js", "TypeScript", "Tailwind CSS", "Lucide React"],
     overview:
-      "Royal Orchard & Spice Farm offers immersive tours through spice plantations, tropical fruit groves, and traditional wood-fired Goan buffet lunches in Codiem Village, Sattari.",
+      "The Ivory Hall is an architectural banquet and convention venue offering air-conditioned grand halls, open-air lawns, and full banquet support.",
     problem:
-      "Prospective visitors were unsure about visiting hours, farm inclusions, meal packages, and rural driving directions into Sattari.",
+      "Event hosts needed clear spatial metrics, hall capacity figures, stage configurations, and quick access to inspect date availability without endless phone tags.",
     solution:
-      "Created an earthy, nature-inspired web experience with tour itineraries, spice education, visiting hours, ticket packages, and interactive route directions.",
+      "Crafted an architectural digital presence detailing hall dimensions, banquet services, visual tour galleries, and direct venue visit bookings.",
     features: [
       {
-        title: "Guided Spice Tour Itinerary",
-        text: "Explains cardamom, black pepper, vanilla, nutmeg cultivation, and traditional organic farming methods.",
+        title: "Hall & Lawn Capacity Visualizer",
+        text: "Clear breakdowns of banquet, theater, and floating capacities across individual indoor and outdoor spaces.",
       },
       {
-        title: "Wood-Fired Buffet Showcase",
-        text: "Highlights the traditional Goan lunch served in clay pots with local spices and heritage recipes.",
+        title: "Venue Walkthrough Gallery",
+        text: "High-resolution photo tours of dining areas, stage setups, green rooms, and architectural details.",
       },
       {
-        title: "Route & Directions Guide",
-        text: "Step-by-step driving directions from Panjim, Mapusa, and South Goa into Sattari Taluka.",
+        title: "Inspection & Availability Scheduling",
+        text: "Direct calendar inquiry allowing prospective clients to book in-person site walk-throughs.",
       },
       {
-        title: "Group Tour WhatsApp Trigger",
-        text: "Quick-connect booking for school trips, tourist excursions, and family day-outs.",
+        title: "In-House Vendor Directory",
+        text: "Highlights catering facilities, valet parking, sound integration, and bridal preparation suites.",
       },
     ],
     design: {
-      colors: ["#173820", "#F6F7F0", "#C78330", "#3E5738"],
-      fonts: ["Syne", "Plus Jakarta Sans"],
+      colors: ["#1A1A1A", "#F9F8F5", "#C5A880", "#EAE6DE"],
+      fonts: ["Cinzel", "Plus Jakarta Sans"],
     },
     images: [
       {
-        src: "/work/spice-farm/desktop.png",
-        alt: "Spice Farm desktop website",
+        src: "/work/the-ivory-hall/desktop.png",
+        alt: "The Ivory Hall desktop preview",
         kind: "desktop",
       },
       {
-        src: "/work/spice-farm/mobile.png",
-        alt: "Spice Farm mobile website",
-        kind: "mobile",
-      },
-    ],
-  },
-  {
-    slug: "solar-site",
-    name: "SOLAR. Clean Energy",
-    client: "SOLAR. Renewable Engineering",
-    clientType: "Clean Tech & Engineering",
-    year: 2025,
-    liveUrl: "https://solar-site-virid-mu.vercel.app/",
-    summary:
-      "High-efficiency rooftop solar systems engineered for homes, luxury villas, and businesses in Goa.",
-    role: ["UX Architecture", "Frontend Development", "Energy Calculator UI"],
-    stack: ["Next.js", "TypeScript", "Tailwind CSS", "Lucide React"],
-    overview:
-      "SOLAR. engineers turnkey rooftop solar installations, battery storage, and net-metering systems for luxury residences, boutique resorts, and commercial properties across Goa.",
-    problem:
-      "Property owners needed to understand estimated power savings, payback timelines, government subsidies, and aesthetic panel integration before booking site visits.",
-    solution:
-      "Constructed an authoritative clean-tech portal featuring interactive savings calculations, technical architecture specifications, and site survey bookings.",
-    features: [
-      {
-        title: "Rooftop Savings Calculator",
-        text: "Interactive estimation tool projecting monthly electricity bill savings and capital payback horizons.",
-      },
-      {
-        title: "Commercial & Residential Specs",
-        text: "Detailed blueprints for on-grid, off-grid, and hybrid energy systems.",
-      },
-      {
-        title: "Salt-Resistant Coastal Engineering",
-        text: "Highlights low-profile black-frame panels built to withstand coastal Goa humidity and monsoons.",
-      },
-      {
-        title: "Instant Feasibility Assessment",
-        text: "Rapid survey form capturing roof dimensions and average electricity bills for fast engineering quotes.",
-      },
-    ],
-    design: {
-      colors: ["#173F35", "#F7FAF8", "#70A95A", "#244E43"],
-      fonts: ["Manrope", "Plus Jakarta Sans"],
-    },
-    images: [
-      {
-        src: "/work/solar-site/desktop.png",
-        alt: "SOLAR. Clean Energy desktop view",
-        kind: "desktop",
-      },
-      {
-        src: "/work/solar-site/mobile.png",
-        alt: "SOLAR. Clean Energy mobile view",
-        kind: "mobile",
-      },
-    ],
-  },
-  {
-    slug: "shalom-paradise",
-    name: "SHALOM Paradise",
-    client: "SHALOM Vacation Stay",
-    clientType: "Hospitality & Vacation Stay",
-    year: 2025,
-    liveUrl: "https://shalomparadise.com/",
-    summary:
-      "Cozy 1BHK apartment stay with private pool in Seraulim, Goa — 2.5 km from Colva Beach.",
-    role: ["Full Stack Development", "Direct Booking Flow", "Local SEO"],
-    stack: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion"],
-    overview:
-      "SHALOM is a boutique 1BHK holiday apartment located in Seraulim, South Goa, featuring a private swimming pool, garden-view balcony, kitchenette, and high-speed Wi-Fi.",
-    problem:
-      "Relying solely on OTA platforms resulted in heavy platform commissions and limited personal communication with recurring guests.",
-    solution:
-      "Engineered an inviting direct-booking landing page highlighting verified amenities, beach proximity, house guidelines, and direct WhatsApp reservation.",
-    features: [
-      {
-        title: "Apartment & Balcony Virtual Tour",
-        text: "Crisp photography showing the air-conditioned bedroom, pool-facing balcony, and equipped kitchen.",
-      },
-      {
-        title: "South Goa Neighborhood Guide",
-        text: "Curated distances and drive times to Colva Beach, Benaulim, local bakeries, and cafes.",
-      },
-      {
-        title: "Zero-Commission Direct Booking",
-        text: "Frictionless direct WhatsApp reservation saving guest fees and giving hosts full control.",
-      },
-      {
-        title: "Host Transparency & Amenities",
-        text: "Transparent checklist detailing high-speed Wi-Fi, pool access hours, power backup, and parking.",
-      },
-    ],
-    design: {
-      colors: ["#10354A", "#F8FBFD", "#2A9D8F", "#1D5470"],
-      fonts: ["Syne", "Plus Jakarta Sans"],
-    },
-    images: [
-      {
-        src: "/work/shalom-paradise/desktop.png",
-        alt: "SHALOM Paradise desktop showcase",
-        kind: "desktop",
-      },
-      {
-        src: "/work/shalom-paradise/mobile.png",
-        alt: "SHALOM Paradise mobile view",
-        kind: "mobile",
-      },
-    ],
-  },
-  {
-    slug: "global-estate-consultancy",
-    name: "Global Estate Consultancy",
-    client: "Global Estate Consultancy Goa",
-    clientType: "Real Estate",
-    year: 2025,
-    liveUrl: "https://globalestateconsultancy.com/",
-    summary:
-      "Verified luxury villas, sea-view apartments, and commercial land across North & South Goa.",
-    role: ["UI/UX Design", "Property Directory Engine", "Lead Generation"],
-    stack: ["Next.js", "TypeScript", "Tailwind CSS", "Lucide React"],
-    overview:
-      "Global Estate Consultancy is a luxury real estate advisory firm specializing in verified villas, beachfront land, and high-yield investment properties across Goa.",
-    problem:
-      "Real estate buyers and NRI investors struggled with unverified listings, unclear legal titles, and fragmented communication across realtors.",
-    solution:
-      "Constructed a luxury real estate directory featuring verified listings, region-based filtering (Assagao, Anjuna, Candolim, South Goa), legal documentation checks, and consultation booking.",
-    features: [
-      {
-        title: "Verified Property Directory",
-        text: "Detailed filters by luxury villas, sea-view apartments, commercial plots, and RERA verification.",
-      },
-      {
-        title: "Goa Micro-Market Filtering",
-        text: "Targeted browsing across prime Goa corridors including Assagao, Candolim, and South Goa beaches.",
-      },
-      {
-        title: "Private Site Visit Scheduling",
-        text: "Direct calendar integration for out-of-state buyers flying into Goa for property tours.",
-      },
-      {
-        title: "Legal & NRI Investment Guidance",
-        text: "Clear breakdowns of title due diligence, transfer procedures, and expected rental yields.",
-      },
-    ],
-    design: {
-      colors: ["#0F1E2E", "#F9FAFC", "#C5A059", "#1B3047"],
-      fonts: ["Syne", "Plus Jakarta Sans"],
-    },
-    images: [
-      {
-        src: "/work/global-estate-consultancy/desktop.png",
-        alt: "Global Estate Consultancy desktop",
-        kind: "desktop",
-      },
-      {
-        src: "/work/global-estate-consultancy/mobile.png",
-        alt: "Global Estate Consultancy mobile",
+        src: "/work/the-ivory-hall/mobile.png",
+        alt: "The Ivory Hall mobile view",
         kind: "mobile",
       },
     ],
@@ -549,57 +398,53 @@ export const projects: Project[] = [
     ],
   },
   {
-    slug: "billease",
-    name: "BillEase",
-    client: "BillEase Platform",
-    clientType: "SaaS & Fintech",
-    year: 2026,
-    liveUrl: "https://billease-v1.vercel.app",
+    slug: "global-estate-consultancy",
+    name: "Global Estate Consultancy",
+    client: "Global Estate Consultancy Goa",
+    clientType: "Real Estate",
+    year: 2025,
+    liveUrl: "https://globalestateconsultancy.com/",
     summary:
-      "Multi-tenant billing, quotation, invoice, and payment ledger SaaS for modern businesses.",
-    role: ["Full Stack Architecture", "Tactile Neo-Clay UI", "Database & Auth"],
-    stack: ["Next.js 15", "TypeScript", "Tailwind CSS", "Supabase PostgreSQL", "React 19"],
+      "Verified luxury villas, sea-view apartments, and commercial land across North & South Goa.",
+    role: ["UI/UX Design", "Property Directory Engine", "Lead Generation"],
+    stack: ["Next.js", "TypeScript", "Tailwind CSS", "Lucide React"],
     overview:
-      "BillEase is a multi-tenant billing, quotation, and accounting platform engineered for agencies, service providers, contractors, and growing SMBs.",
+      "Global Estate Consultancy is a luxury real estate advisory firm specializing in verified villas, beachfront land, and high-yield investment properties across Goa.",
     problem:
-      "Businesses were struggling with manual spreadsheets, delayed receivables, and tedious manual recreation of invoices from estimates.",
+      "Real estate buyers and NRI investors struggled with unverified listings, unclear legal titles, and fragmented communication across realtors.",
     solution:
-      "Engineered an all-in-one financial operating system with 1-click quotation conversion, tactile neo-claymorphism UI, real-time ledgers, and UPI QR invoicing.",
+      "Constructed a luxury real estate directory featuring verified listings, region-based filtering (Assagao, Anjuna, Candolim, South Goa), legal documentation checks, and consultation booking.",
     features: [
       {
-        title: "Tactile Neo-Claymorphism UI",
-        text: "Bespoke physical press physics and dual-layer depth shadows creating an enjoyable accounting workflow.",
+        title: "Verified Property Directory",
+        text: "Detailed filters by luxury villas, sea-view apartments, commercial plots, and RERA verification.",
       },
       {
-        title: "1-Click Quotation to Invoice",
-        text: "Instantly transforms approved estimates into legal GST/tax invoices without duplicate data entry.",
+        title: "Goa Micro-Market Filtering",
+        text: "Targeted browsing across prime Goa corridors including Assagao, Candolim, and South Goa beaches.",
       },
       {
-        title: "Dynamic UPI QR Code Generator",
-        text: "Generates bank-linked UPI QR codes on every customer invoice for zero-delay payment settlement.",
+        title: "Private Site Visit Scheduling",
+        text: "Direct calendar integration for out-of-state buyers flying into Goa for property tours.",
       },
       {
-        title: "Automated WhatsApp Reminders",
-        text: "1-click pre-filled payment reminders with outstanding balances sent straight to client phones.",
-      },
-      {
-        title: "Real-Time Payments & Client CRM",
-        text: "Multi-tenant audit ledger tracking partial payments, advance tokens, and customer valuation.",
+        title: "Legal & NRI Investment Guidance",
+        text: "Clear breakdowns of title due diligence, transfer procedures, and expected rental yields.",
       },
     ],
     design: {
-      colors: ["#0F172A", "#F8FAFC", "#38BDF8", "#1E293B"],
+      colors: ["#0F1E2E", "#F9FAFC", "#C5A059", "#1B3047"],
       fonts: ["Syne", "Plus Jakarta Sans"],
     },
     images: [
       {
-        src: "/work/billease/desktop.png",
-        alt: "BillEase SaaS desktop dashboard",
+        src: "/work/global-estate-consultancy/desktop.png",
+        alt: "Global Estate Consultancy desktop",
         kind: "desktop",
       },
       {
-        src: "/work/billease/mobile.png",
-        alt: "BillEase SaaS mobile preview",
+        src: "/work/global-estate-consultancy/mobile.png",
+        alt: "Global Estate Consultancy mobile",
         kind: "mobile",
       },
     ],
@@ -664,64 +509,6 @@ export const projects: Project[] = [
     featured: true,
   },
   {
-    slug: "aangan-and-aura",
-    name: "Aangan & Aura",
-    client: "Aangan & Aura Celebrations",
-    clientType: "Weddings & Bespoke Events",
-    year: 2026,
-    liveUrl: "https://event-management-wedding.vercel.app/",
-    summary:
-      "Thoughtfully curated luxury destination weddings and heritage celebrations across Goa, Rajasthan, and nationwide.",
-    role: [
-      "Brand Narrative",
-      "UI/UX Art Direction",
-      "Next.js Engineering",
-      "Inquiry Optimization",
-    ],
-    stack: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion"],
-    overview:
-      "Aangan & Aura is an artisanal wedding planning and experiential design studio crafting deeply personal, heritage-inspired destination weddings that balance timeless Indian warmth with modern refinement.",
-    problem:
-      "Couples planning destination weddings from across India and abroad were overwhelmed by cookie-cutter event agencies and sought a transparent, reassuring planning team with impeccable aesthetic taste and calm execution.",
-    solution:
-      "Designed an intimate, emotionally resonant digital showcase highlighting real celebrations, curated tier packages (Silver, Gold, Royal), and an intuitive inquiry flow connecting couples directly with wedding directors.",
-    features: [
-      {
-        title: "Real Celebrations Gallery",
-        text: "High-resolution visual retrospective with immersive full-screen lightbox previews of intimate sangeets, royal mandaps, and coastal receptions.",
-      },
-      {
-        title: "Curated Planning Tiers",
-        text: "Transparent overview of comprehensive services ranging from partial month-of styling to full end-to-end royal wedding production.",
-      },
-      {
-        title: "Thoughtful Storytelling Approach",
-        text: "Editorial narrative detailing the studio's listening-first methodology, calming coordination, and heritage floral aesthetics.",
-      },
-      {
-        title: "Instant Wedding Consultation Trigger",
-        text: "Pre-filled inquiry form and WhatsApp integration routing wedding dates, guest counts, and venue preferences to senior planners.",
-      },
-    ],
-    design: {
-      colors: ["#FAF7F2", "#C27A58", "#332A26", "#D4A373"],
-      fonts: ["Syne", "Plus Jakarta Sans"],
-    },
-    images: [
-      {
-        src: "/work/aangan-and-aura/desktop.png",
-        alt: "Aangan & Aura bespoke weddings desktop flagship preview",
-        kind: "desktop",
-      },
-      {
-        src: "/work/aangan-and-aura/mobile.png",
-        alt: "Aangan & Aura mobile responsive wedding experience",
-        kind: "mobile",
-      },
-    ],
-    featured: true,
-  },
-  {
     slug: "rangoli-routes",
     name: "Rangoli Routes",
     client: "Rangoli Routes Travel Studio",
@@ -774,6 +561,219 @@ export const projects: Project[] = [
       {
         src: "/work/rangoli-routes/mobile.png",
         alt: "Rangoli Routes mobile responsive itinerary experience",
+        kind: "mobile",
+      },
+    ],
+    featured: true,
+  },
+  {
+    slug: "solar-site",
+    name: "SOLAR. Clean Energy",
+    client: "SOLAR. Renewable Engineering",
+    clientType: "Clean Tech & Engineering",
+    year: 2025,
+    liveUrl: "https://solar-site-virid-mu.vercel.app/",
+    summary:
+      "High-efficiency rooftop solar systems engineered for homes, luxury villas, and businesses in Goa.",
+    role: ["UX Architecture", "Frontend Development", "Energy Calculator UI"],
+    stack: ["Next.js", "TypeScript", "Tailwind CSS", "Lucide React"],
+    overview:
+      "SOLAR. engineers turnkey rooftop solar installations, battery storage, and net-metering systems for luxury residences, boutique resorts, and commercial properties across Goa.",
+    problem:
+      "Property owners needed to understand estimated power savings, payback timelines, government subsidies, and aesthetic panel integration before booking site visits.",
+    solution:
+      "Constructed an authoritative clean-tech portal featuring interactive savings calculations, technical architecture specifications, and site survey bookings.",
+    features: [
+      {
+        title: "Rooftop Savings Calculator",
+        text: "Interactive estimation tool projecting monthly electricity bill savings and capital payback horizons.",
+      },
+      {
+        title: "Commercial & Residential Specs",
+        text: "Detailed blueprints for on-grid, off-grid, and hybrid energy systems.",
+      },
+      {
+        title: "Salt-Resistant Coastal Engineering",
+        text: "Highlights low-profile black-frame panels built to withstand coastal Goa humidity and monsoons.",
+      },
+      {
+        title: "Instant Feasibility Assessment",
+        text: "Rapid survey form capturing roof dimensions and average electricity bills for fast engineering quotes.",
+      },
+    ],
+    design: {
+      colors: ["#173F35", "#F7FAF8", "#70A95A", "#244E43"],
+      fonts: ["Manrope", "Plus Jakarta Sans"],
+    },
+    images: [
+      {
+        src: "/work/solar-site/desktop.png",
+        alt: "SOLAR. Clean Energy desktop view",
+        kind: "desktop",
+      },
+      {
+        src: "/work/solar-site/mobile.png",
+        alt: "SOLAR. Clean Energy mobile view",
+        kind: "mobile",
+      },
+    ],
+  },
+  {
+    slug: "noir-beat",
+    name: "NOIR BEAT",
+    client: "NOIR BEAT Entertainment",
+    clientType: "Entertainment & Creative",
+    year: 2025,
+    liveUrl: "https://nor-bit.vercel.app/",
+    summary:
+      "Premier DJ performances, club residencies, sound, lighting, and nightlife production.",
+    role: ["Creative Direction", "Web Development", "Audio-Visual Styling"],
+    stack: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion"],
+    overview:
+      "NOIR BEAT is an audio-visual entertainment collective delivering high-energy DJ performances, state-of-the-art concert sound systems, and lighting for festivals and clubs.",
+    problem:
+      "The brand required a high-energy, dark-aesthetic digital presence to showcase live sets, technical stage riders, sound equipment, and quick booking access for promoters.",
+    solution:
+      "Engineered an electric dark-mode aesthetic with neon accents, dynamic mix previews, gear inventory specifications, and promoter booking forms.",
+    features: [
+      {
+        title: "High-Energy Dark Aesthetics",
+        text: "Deep black background paired with pulse accents mirroring stage lighting and nightlife vibes.",
+      },
+      {
+        title: "Live Sets & Musical Genres",
+        text: "Showcases previous festival performances, curated mixes, and sound styles.",
+      },
+      {
+        title: "Technical Equipment & Rider Specs",
+        text: "Detailed inventory of professional acoustics, line arrays, lighting rigs, and DJ consoles.",
+      },
+      {
+        title: "Express Promoter Booking",
+        text: "Direct booking channel for event organizers, clubs, and wedding planners.",
+      },
+    ],
+    design: {
+      colors: ["#0A0A0A", "#FF2A5F", "#00F0FF", "#1F1F1F"],
+      fonts: ["Syne", "Plus Jakarta Sans"],
+    },
+    images: [
+      {
+        src: "/work/noir-beat/desktop.png",
+        alt: "NOIR BEAT desktop showcase",
+        kind: "desktop",
+      },
+      {
+        src: "/work/noir-beat/mobile.png",
+        alt: "NOIR BEAT mobile view",
+        kind: "mobile",
+      },
+    ],
+  },
+  {
+    slug: "spice-farm",
+    name: "Royal Orchard & Spice Farm",
+    client: "Royal Orchard & Spice Farm",
+    clientType: "Agro-tourism & Experiences",
+    year: 2025,
+    liveUrl: "https://spice-farm.vercel.app/",
+    summary:
+      "Discover the flavours of Goa naturally — an authentic agro-tourism experience in Sattari, Goa.",
+    role: ["Brand Strategy", "Website Development", "Local SEO"],
+    stack: ["Next.js", "TypeScript", "Tailwind CSS", "Lucide React"],
+    overview:
+      "Royal Orchard & Spice Farm offers immersive tours through spice plantations, tropical fruit groves, and traditional wood-fired Goan buffet lunches in Codiem Village, Sattari.",
+    problem:
+      "Prospective visitors were unsure about visiting hours, farm inclusions, meal packages, and rural driving directions into Sattari.",
+    solution:
+      "Created an earthy, nature-inspired web experience with tour itineraries, spice education, visiting hours, ticket packages, and interactive route directions.",
+    features: [
+      {
+        title: "Guided Spice Tour Itinerary",
+        text: "Explains cardamom, black pepper, vanilla, nutmeg cultivation, and traditional organic farming methods.",
+      },
+      {
+        title: "Wood-Fired Buffet Showcase",
+        text: "Highlights the traditional Goan lunch served in clay pots with local spices and heritage recipes.",
+      },
+      {
+        title: "Route & Directions Guide",
+        text: "Step-by-step driving directions from Panjim, Mapusa, and South Goa into Sattari Taluka.",
+      },
+      {
+        title: "Group Tour WhatsApp Trigger",
+        text: "Quick-connect booking for school trips, tourist excursions, and family day-outs.",
+      },
+    ],
+    design: {
+      colors: ["#173820", "#F6F7F0", "#C78330", "#3E5738"],
+      fonts: ["Syne", "Plus Jakarta Sans"],
+    },
+    images: [
+      {
+        src: "/work/spice-farm/desktop.png",
+        alt: "Spice Farm desktop website",
+        kind: "desktop",
+      },
+      {
+        src: "/work/spice-farm/mobile.png",
+        alt: "Spice Farm mobile website",
+        kind: "mobile",
+      },
+    ],
+  },
+  {
+    slug: "billease",
+    name: "BillEase",
+    client: "BillEase Platform",
+    clientType: "SaaS & Fintech",
+    year: 2026,
+    liveUrl: "https://billease-v1.vercel.app",
+    summary:
+      "Multi-tenant billing, quotation, invoice, and payment ledger SaaS for modern businesses.",
+    role: ["Full Stack Architecture", "Tactile Neo-Clay UI", "Database & Auth"],
+    stack: ["Next.js 15", "TypeScript", "Tailwind CSS", "Supabase PostgreSQL", "React 19"],
+    overview:
+      "BillEase is a multi-tenant billing, quotation, and accounting platform engineered for agencies, service providers, contractors, and growing SMBs.",
+    problem:
+      "Businesses were struggling with manual spreadsheets, delayed receivables, and tedious manual recreation of invoices from estimates.",
+    solution:
+      "Engineered an all-in-one financial operating system with 1-click quotation conversion, tactile neo-claymorphism UI, real-time ledgers, and UPI QR invoicing.",
+    features: [
+      {
+        title: "Tactile Neo-Claymorphism UI",
+        text: "Bespoke physical press physics and dual-layer depth shadows creating an enjoyable accounting workflow.",
+      },
+      {
+        title: "1-Click Quotation to Invoice",
+        text: "Instantly transforms approved estimates into legal GST/tax invoices without duplicate data entry.",
+      },
+      {
+        title: "Dynamic UPI QR Code Generator",
+        text: "Generates bank-linked UPI QR codes on every customer invoice for zero-delay payment settlement.",
+      },
+      {
+        title: "Automated WhatsApp Reminders",
+        text: "1-click pre-filled payment reminders with outstanding balances sent straight to client phones.",
+      },
+      {
+        title: "Real-Time Payments & Client CRM",
+        text: "Multi-tenant audit ledger tracking partial payments, advance tokens, and customer valuation.",
+      },
+    ],
+    design: {
+      colors: ["#0F172A", "#F8FAFC", "#38BDF8", "#1E293B"],
+      fonts: ["Syne", "Plus Jakarta Sans"],
+    },
+    images: [
+      {
+        src: "/work/billease/desktop.png",
+        alt: "BillEase SaaS desktop dashboard",
+        kind: "desktop",
+      },
+      {
+        src: "/work/billease/mobile.png",
+        alt: "BillEase SaaS mobile preview",
         kind: "mobile",
       },
     ],

@@ -3,7 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { Project } from "@/types/project";
-import { ExternalLink, ArrowRight, Eye } from "lucide-react";
+import { ExternalLink, ArrowRight } from "lucide-react";
 
 interface ProjectCardProps {
   project: Project;
@@ -15,18 +15,15 @@ export function ProjectCard({ project, priority = false }: ProjectCardProps) {
     project.images.find((img) => img.kind === "desktop") || project.images[0];
 
   return (
-    <article className="group relative flex flex-col rounded-2xl border border-sand-300/80 dark:border-coastal-800 bg-sand-50/70 dark:bg-coastal-900/60 overflow-hidden shadow-sm hover:shadow-xl dark:hover:shadow-2xl dark:hover:shadow-black/40 transition-all duration-300 card-interactive-container">
-      {/* Whole card clickable link to case study */}
-      <Link
-        href={`/work/${project.slug}`}
-        className="absolute inset-0 z-10 focus-visible:ring-2 focus-visible:ring-coastal-500 rounded-2xl"
-        aria-label={`View case study for ${project.name}`}
+    <article className="group relative flex flex-col rounded-2xl border border-sand-300/80 dark:border-coastal-800 bg-sand-50/70 dark:bg-coastal-900/60 overflow-hidden shadow-sm hover:shadow-xl dark:hover:shadow-2xl dark:hover:shadow-black/40 transition-all duration-300">
+      {/* Hero Screenshot Frame — Clicking opens the Live Site */}
+      <a
+        href={project.liveUrl}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="block relative w-full aspect-[16/10] sm:aspect-[16/11] bg-sand-200/50 dark:bg-coastal-950/80 overflow-hidden border-b border-sand-200 dark:border-coastal-800/80 group/preview"
+        title={`Visit live site for ${project.name}`}
       >
-        <span className="sr-only">View {project.name} case study</span>
-      </Link>
-
-      {/* Hero Screenshot with Standout Hover-Scroll Preview Interaction */}
-      <div className="relative w-full aspect-[16/10] sm:aspect-[16/11] bg-sand-200/50 dark:bg-coastal-950/80 overflow-hidden border-b border-sand-200 dark:border-coastal-800/80">
         {/* Device top chrome / mockup bar */}
         <div className="absolute top-0 left-0 right-0 z-20 h-7 bg-sand-100/90 dark:bg-coastal-950/90 backdrop-blur-sm border-b border-sand-200/60 dark:border-coastal-800/60 px-3 flex items-center justify-between">
           <div className="flex items-center gap-1.5">
@@ -37,10 +34,10 @@ export function ProjectCard({ project, priority = false }: ProjectCardProps) {
           <div className="text-[10px] font-mono tracking-tight text-coastal-600/70 dark:text-sand-400/70 truncate max-w-[200px]">
             {project.liveUrl.replace(/^https?:\/\//, "")}
           </div>
-          <div className="w-8" />
+          <ExternalLink className="w-3 h-3 text-coastal-500/70 dark:text-sand-400/70 group-hover/preview:text-coastal-900 dark:group-hover/preview:text-sand-100 transition-colors" />
         </div>
 
-        {/* Scrollable image container */}
+        {/* Clean, static image preview */}
         <div className="relative w-full h-full pt-7 overflow-hidden">
           <div className="relative w-full h-full overflow-hidden">
             <Image
@@ -49,44 +46,45 @@ export function ProjectCard({ project, priority = false }: ProjectCardProps) {
               width={1440}
               height={900}
               priority={priority}
-              className="card-preview-img w-full h-auto object-cover object-top"
+              className="w-full h-full object-cover object-top transition-transform duration-500 group-hover/preview:scale-[1.02]"
             />
           </div>
-
-          {/* Interactive preview cue pill */}
-          <div className="absolute bottom-3 right-3 z-20 pointer-events-none hidden sm:inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-coastal-950/70 text-sand-100 text-[11px] font-medium backdrop-blur-md opacity-80 group-hover:opacity-100 transition-opacity">
-            <Eye className="w-3 h-3 text-clay-400" />
-            <span>Hover to preview full page</span>
-          </div>
         </div>
-      </div>
+      </a>
 
       {/* Card Content */}
       <div className="p-6 sm:p-7 flex flex-col flex-1 justify-between gap-5">
         <div className="space-y-3">
-          {/* Header Row: Client Type Badge & Live Site Button */}
+          {/* Header Row: Client Type Badge & Live Indicator */}
           <div className="flex items-center justify-between gap-2">
             <span className="inline-flex items-center px-2.5 py-0.8 rounded-full text-xs font-semibold bg-sand-200/80 dark:bg-coastal-800 text-coastal-900 dark:text-sand-200">
               {project.clientType}
             </span>
 
-            {/* Live site link (clickable without triggering card navigation) */}
             <a
               href={project.liveUrl}
               target="_blank"
               rel="noopener noreferrer"
-              onClick={(e) => e.stopPropagation()}
-              className="relative z-20 inline-flex items-center gap-1 text-xs font-medium text-clay-700 dark:text-clay-400 hover:text-clay-900 dark:hover:text-clay-200 transition-colors p-1 -m-1 focus-visible:ring-2 focus-visible:ring-coastal-500 rounded"
-              title={`Open live site for ${project.name}`}
+              className="inline-flex items-center gap-1.5 text-xs font-medium text-emerald-700 dark:text-emerald-400 hover:underline"
+              title={`Visit ${project.name} live site`}
             >
-              <span>Live site</span>
-              <ExternalLink className="w-3.5 h-3.5" />
+              <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
+              <span>Live Site</span>
+              <ExternalLink className="w-3 h-3" />
             </a>
           </div>
 
-          {/* Project Name */}
-          <h2 className="font-display text-2xl font-bold text-coastal-950 dark:text-sand-50 group-hover:text-coastal-600 dark:group-hover:text-coastal-300 transition-colors">
-            {project.name}
+          {/* Project Name — Links to Live Site */}
+          <h2 className="font-display text-2xl font-bold text-coastal-950 dark:text-sand-50 transition-colors">
+            <a
+              href={project.liveUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:text-coastal-600 dark:hover:text-coastal-300 inline-flex items-center gap-2 group/title"
+            >
+              <span>{project.name}</span>
+              <ExternalLink className="w-4 h-4 opacity-0 group-hover/title:opacity-100 transition-opacity" />
+            </a>
           </h2>
 
           {/* One-line result / summary */}
@@ -95,8 +93,8 @@ export function ProjectCard({ project, priority = false }: ProjectCardProps) {
           </p>
         </div>
 
-        {/* Footer: Tech Stack Tags & Case Study CTA */}
-        <div className="pt-2 border-t border-sand-200/80 dark:border-coastal-800/60 flex flex-wrap items-center justify-between gap-3">
+        {/* Footer: Tech Stack Tags & CTAs (Primary Live Site, Secondary Case Study) */}
+        <div className="pt-3 border-t border-sand-200/80 dark:border-coastal-800/60 flex flex-wrap items-center justify-between gap-3">
           <div className="flex flex-wrap items-center gap-1.5">
             {project.stack.slice(0, 3).map((tech, idx) => (
               <span
@@ -113,9 +111,26 @@ export function ProjectCard({ project, priority = false }: ProjectCardProps) {
             )}
           </div>
 
-          <div className="inline-flex items-center gap-1 text-xs font-semibold text-coastal-800 dark:text-sand-200 group-hover:translate-x-1 transition-transform">
-            <span>Read Case Study</span>
-            <ArrowRight className="w-3.5 h-3.5" />
+          {/* Actions: Secondary Case Study, Primary Visit Live Site */}
+          <div className="flex items-center gap-2.5">
+            <Link
+              href={`/work/${project.slug}`}
+              className="inline-flex items-center gap-1 text-xs font-semibold text-coastal-700 dark:text-sand-300 hover:text-coastal-950 dark:hover:text-sand-100 transition-colors py-1.5 px-2.5 rounded hover:bg-sand-200/60 dark:hover:bg-coastal-800/60"
+              title={`Read case study for ${project.name}`}
+            >
+              <span>Case Study</span>
+              <ArrowRight className="w-3 h-3 text-clay-600 dark:text-clay-400" />
+            </Link>
+
+            <a
+              href={project.liveUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-coastal-900 dark:bg-sand-100 text-sand-50 dark:text-coastal-950 font-semibold text-xs shadow-sm hover:bg-coastal-800 dark:hover:bg-sand-200 transition-all hover:scale-[1.02] active:scale-[0.98] focus-visible:ring-2 focus-visible:ring-coastal-500"
+            >
+              <span>Visit Site</span>
+              <ExternalLink className="w-3.5 h-3.5" />
+            </a>
           </div>
         </div>
       </div>

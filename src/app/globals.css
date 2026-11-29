@@ -66,21 +66,6 @@ select:focus-visible {
   border-radius: 4px;
 }
 
-/* Scroll preview on card */
-.card-preview-viewport {
-  position: relative;
-  overflow: hidden;
-  border-radius: 0.75rem;
-}
-
-.card-preview-img {
-  transition: transform 6s cubic-bezier(0.25, 1, 0.5, 1);
-  will-change: transform;
-}
-
-.card-interactive-container:hover .card-preview-img {
-  transform: translateY(calc(-100% + 360px));
-}
 
 @media (prefers-reduced-motion: reduce) {
   *,

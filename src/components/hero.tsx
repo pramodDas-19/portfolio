@@ -187,15 +187,17 @@ export function Hero() {
                 {/* Overlay details on hover */}
                 <div className="absolute inset-0 bg-gradient-to-t from-coastal-950/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
                   <span className="text-xs font-medium text-white flex items-center gap-1.5">
-                    <Eye className="w-3.5 h-3.5" />
-                    <span>Click to open case study</span>
+                    <ExternalLink className="w-3.5 h-3.5" />
+                    <span>Open live website</span>
                   </span>
                 </div>
 
-                <Link
-                  href={`/work/${currentProject.slug}`}
+                <a
+                  href={currentProject.liveUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="absolute inset-0 z-10"
-                  aria-label={`View ${currentProject.name} case study`}
+                  aria-label={`Open ${currentProject.name} live website`}
                 />
               </div>
 
@@ -204,7 +206,15 @@ export function Hero() {
                 <div className="flex items-start justify-between gap-3">
                   <div>
                     <h3 className="font-display text-lg font-bold text-coastal-950 dark:text-sand-50">
-                      {currentProject.name}
+                      <a
+                        href={currentProject.liveUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="hover:text-coastal-600 dark:hover:text-coastal-300 transition-colors inline-flex items-center gap-1.5"
+                      >
+                        <span>{currentProject.name}</span>
+                        <ExternalLink className="w-3.5 h-3.5 opacity-60" />
+                      </a>
                     </h3>
                     <p className="text-xs text-coastal-700/90 dark:text-sand-300/90 line-clamp-1">
                       {currentProject.summary}
@@ -215,10 +225,11 @@ export function Hero() {
                     href={currentProject.liveUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="relative z-20 shrink-0 p-2 rounded-lg bg-sand-200/80 dark:bg-coastal-800 text-coastal-900 dark:text-sand-200 hover:bg-sand-300 dark:hover:bg-coastal-700 transition-colors"
+                    className="relative z-20 shrink-0 px-3 py-1.5 rounded-full bg-coastal-900 dark:bg-sand-100 text-sand-50 dark:text-coastal-950 text-xs font-semibold hover:bg-coastal-800 dark:hover:bg-sand-200 transition-colors inline-flex items-center gap-1 shadow-xs"
                     title={`Open live site for ${currentProject.name}`}
                   >
-                    <ExternalLink className="w-3.5 h-3.5" />
+                    <span>Visit</span>
+                    <ExternalLink className="w-3 h-3" />
                   </a>
                 </div>
 
@@ -236,10 +247,10 @@ export function Hero() {
 
                   <Link
                     href={`/work/${currentProject.slug}`}
-                    className="font-semibold text-clay-700 dark:text-clay-400 hover:text-clay-900 dark:hover:text-clay-300 inline-flex items-center gap-1"
+                    className="font-medium text-coastal-700 dark:text-sand-400 hover:text-coastal-950 dark:hover:text-sand-100 inline-flex items-center gap-1"
                   >
-                    <span>Read Case Study</span>
-                    <ArrowUpRight className="w-3.5 h-3.5" />
+                    <span>Case Study</span>
+                    <ArrowUpRight className="w-3.5 h-3.5 text-clay-600 dark:text-clay-400" />
                   </Link>
                 </div>
               </div>
